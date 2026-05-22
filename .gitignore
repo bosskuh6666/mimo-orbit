@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.key
+credentials.json
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Logs / runs
+*.log
+runs/
+artifacts/

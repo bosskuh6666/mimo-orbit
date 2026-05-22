@@ -1,0 +1,22 @@
+[
+  {
+    "role": "planner",
+    "instruction": "Decompose the goal into 3-5 atomic steps. Output JSON only."
+  },
+  {
+    "role": "researcher",
+    "instruction": "For the plan above, list relevant facts, libraries, and unknowns. Cite sources or flag as 'unverified'."
+  },
+  {
+    "role": "coder",
+    "instruction": "Implement the plan as production-ready code. Output one fenced block per file with a leading comment line containing the file path."
+  },
+  {
+    "role": "reviewer",
+    "instruction": "Review the code above. Flag correctness, security, perf, and missing tests. Verdict APPROVE / REQUEST_CHANGES / BLOCK."
+  },
+  {
+    "role": "summarizer",
+    "instruction": "Summarize the run for a human reviewer in <= 8 bullets. Lead with the verdict."
+  }
+]

@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mimo-orbit"
+version = "0.1.0"
+description = "Multi-agent orchestration toolkit for Xiaomi MiMo V2.5 — planner, coder, reviewer pipelines with long-chain reasoning."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "bosskuh6666" }]
+keywords = ["mimo", "xiaomi", "agent", "multi-agent", "llm", "claude-code", "cursor"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development",
+]
+dependencies = [
+  "openai>=1.40",
+  "httpx>=0.27",
+  "pydantic>=2.7",
+  "rich>=13.7",
+  "typer>=0.12",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.6", "mypy>=1.10"]
+
+[project.scripts]
+mimo-orbit = "mimo_orbit.cli:app"
+
+[project.urls]
+Homepage   = "https://github.com/bosskuh6666/mimo-orbit"
+MiMo       = "https://platform.xiaomimimo.com"
+Issues     = "https://github.com/bosskuh6666/mimo-orbit/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
